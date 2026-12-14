@@ -75,11 +75,11 @@ const LEAD_ENDPOINT = 'https://lead-relay.leestygpt.workers.dev/lead/HQ7UDRJ9N8'
   /* cookie */
   const bar = $('#cookie');
   let seen = false;
-  try { seen = localStorage.getItem('cookieOk'); } catch (e) {}
+  try { seen = localStorage.getItem('usachevaCookieOk'); } catch (e) {}
   bar.hidden = !!seen;
   $('#cookieOk').addEventListener('click', () => {
     bar.hidden = true;
-    try { localStorage.setItem('cookieOk', '1'); } catch (e) {}
+    try { localStorage.setItem('usachevaCookieOk', '1'); } catch (e) {}
   });
 
   model();
@@ -151,7 +151,7 @@ const LEAD_ENDPOINT = 'https://lead-relay.leestygpt.workers.dev/lead/HQ7UDRJ9N8'
     let step = 0, cur = views[0].slice(), raf = 0, order = '';
 
     function project([x, y, z], v) {
-      const [a, t, s] = v;
+      const [a, t] = v, s = v[2] * .92;
       const X = x * Math.cos(a) - z * Math.sin(a), Z = x * Math.sin(a) + z * Math.cos(a);
       const Y = y * Math.cos(t) - Z * Math.sin(t), depth = y * Math.sin(t) + Z * Math.cos(t);
       return [320 + X * s, 285 - Y * s, depth];
