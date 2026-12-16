@@ -18,9 +18,9 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Onest:wght@300..800&family=Unbounded:wght@300..800&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="motion.css">
-<link rel="stylesheet" href="styles.css">
+<link rel="stylesheet" href="styles.css?v=2">
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"RealEstateAgent","name":"Бизнес Площадь Урала","url":"https://murzzsite.github.io/usacheva-pomeschenie-ekb/","image":"https://murzzsite.github.io/usacheva-pomeschenie-ekb/img/og.jpg","telephone":"+7-922-292-23-95","email":"business66@bk.ru","address":{"@type":"PostalAddress","streetAddress":"ул. Амундсена, 105","addressLocality":"Екатеринбург","addressCountry":"RU"},"openingHours":"Mo-Fr 09:00-18:00","areaServed":["Екатеринбург","Свердловская область"],"employee":{"@type":"Person","name":"Екатерина Усачева","jobTitle":"Руководитель агентства"},"sameAs":["https://vk.ru/rieltor_ekaterinburg_rf","https://max.ru/channel_biznes_ploshad_urala","https://biznes-ploshad.ru/"]}
+{"@context":"https://schema.org","@type":"RealEstateAgent","name":"Бизнес Площадь Урала","url":"https://murzzsite.github.io/usacheva-pomeschenie-ekb/","image":"https://murzzsite.github.io/usacheva-pomeschenie-ekb/img/og.jpg","telephone":"+7-922-292-23-95","email":"business66@bk.ru","taxID":"6671314969","address":{"@type":"PostalAddress","streetAddress":"ул. Амундсена, 105","addressLocality":"Екатеринбург","addressCountry":"RU"},"openingHours":"Mo-Fr 09:00-18:00","areaServed":["Екатеринбург","Свердловская область"],"employee":{"@type":"Person","name":"Екатерина Усачева","jobTitle":"Руководитель агентства"},"sameAs":["https://vk.ru/rieltor_ekaterinburg_rf","https://max.ru/channel_biznes_ploshad_urala","https://biznes-ploshad.ru/"]}
 </script>
 <script src="motion.js" defer></script>
 <script src="script.js" defer></script>
@@ -168,33 +168,19 @@
   </div>
 </section>
 
-<section class="objects wrap" id="objects" aria-labelledby="obj-h">
-  <h2 id="obj-h">Объекты агентства</h2>
-  <p class="objects__note">Из подборки на сайте «Бизнес Площадь Урала». Наличие и условия уточняйте: объект могли уже сдать или продать.</p>
-  <article class="obj">
-    <div class="obj__photos">
-      <img src="img/apteka.webp" alt="Вход в аптеку «Фармленд» на первом этаже жилого дома в Екатеринбурге" width="1200" height="900" loading="lazy">
-      <img src="img/apteka-fasad.webp" alt="Фасад помещения с вывеской «Аптека Фармленд» и пандусом" width="800" height="600" loading="lazy">
+<section class="objects price wrap" id="objects" aria-labelledby="obj-h">
+  <div>
+    <h2 id="obj-h">Объекты под ваш запрос</h2>
+    <p>Объекты меняются, поэтому начните с задачи: что ищете, какая нужна площадь, район и сумма.</p>
+  </div>
+  <div>
+    <p class="objects__text">Новые объекты и разборы я публикую в бизнес-сообществе в MAX. Подборка есть и на сайте агентства, наличие и условия уточняйте.</p>
+    <div class="btns">
+      <a class="btn" href="#form">Написать, что ищу</a>
+      <a class="btn btn--line" href="https://max.ru/channel_biznes_ploshad_urala" target="_blank" rel="noopener">Сообщество в MAX</a>
     </div>
-    <div class="obj__text">
-      <h3>Готовый арендный бизнес: аптека «Фармленд»</h3>
-      <p>Нежилое помещение 42 м² с федеральным арендатором. Екатеринбург.</p>
-      <a class="link" href="#form" data-topic="Купить под доход" data-note="Интересует помещение 42 м² с аптекой «Фармленд»">Спросить об объекте</a>
-    </div>
-  </article>
-  <article class="obj obj--flip">
-    <div class="obj__photos">
-      <img src="img/zdanie.webp" alt="Отдельно стоящее торговое здание с «Пятёрочкой» и парковкой зимой" width="1200" height="900" loading="lazy">
-      <img src="img/zdanie-vhod.webp" alt="Вход в винотеку «Магнум» в том же здании" width="800" height="600" loading="lazy">
-      <img src="img/zdanie-pvz.webp" alt="Пункты выдачи в торце здания" width="790" height="800" loading="lazy">
-    </div>
-    <div class="obj__text">
-      <h3>Аренда: 250 м² в отдельно стоящем здании</h3>
-      <p>Универсальное помещение в здании 1000 м². 500 м² занимает «Пятёрочка», рядом винотека «Магнум», пивной магазин и пункты выдачи.</p>
-      <a class="link" href="#form" data-topic="Аренда помещения" data-note="Интересует помещение 250 м² рядом с «Пятёрочкой»">Спросить об объекте</a>
-    </div>
-  </article>
-  <p><a class="link" href="https://biznes-ploshad.ru/" target="_blank" rel="noopener">Все объекты на сайте агентства</a></p>
+    <p><a class="link" href="https://biznes-ploshad.ru/" target="_blank" rel="noopener">Объекты на сайте агентства</a></p>
+  </div>
 </section>
 
 <section class="price wrap" id="price" aria-labelledby="price-h">
@@ -263,6 +249,7 @@
 
 <footer class="foot wrap">
   <p><b>Екатерина Усачева</b>, агентство «Бизнес Площадь Урала», Екатеринбург</p>
+  <p>ООО, ИНН 6671314969</p>
   <p><a href="privacy.html">Политика конфиденциальности</a></p>
   <p class="fine">Материалы сайта справочные, не являются публичной офертой и инвестиционной рекомендацией.</p>
 </footer>
