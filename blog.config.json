@@ -1,0 +1,41 @@
+{
+  "siteName": "Бизнес Площадь Урала",
+  "siteUrl": "https://murzzsite.github.io/usacheva-pomeschenie-ekb",
+  "lang": "ru",
+  "repo": "murzzsite/usacheva-pomeschenie-ekb",
+  "ref": "HQ7UDRJ9N8",
+  "workerUrl": "https://lead-relay.leestygpt.workers.dev",
+  "blogTitle": "Блог",
+  "blogDescription": "Коммерческая недвижимость Екатеринбурга и Свердловской области: подбор, аренда, продажа, проверка объектов.",
+  "homeTitle": "Полезные статьи",
+  "author": {
+    "name": "Екатерина Усачева",
+    "jobTitle": "Руководитель агентства недвижимости",
+    "type": "Person"
+  },
+  "ctaTitle": "Остались вопросы?",
+  "ctaText": "Оставьте заявку — разберём вашу ситуацию и подскажем следующий шаг.",
+  "ctaButton": "Оставить заявку",
+  "ctaUrl": "https://murzzsite.github.io/usacheva-pomeschenie-ekb/#form",
+  "disclaimer": "Материал справочный, не является индивидуальной инвестиционной или юридической рекомендацией.",
+  "telegramNotify": false,
+  "cadenceDays": 7,
+  "homeLatest": 3,
+  "staticPages": [
+    "/",
+    "/presentation.html",
+    "/voprosy.html"
+  ],
+  "indexNowKey": "7a82b38f2ecdd631ea74648568811f87",
+  "previewSecret": "2a1f771e5776c5f8",
+  "theme": {
+    "accent": "#14503F",
+    "accent-soft": "#E3EBE5",
+    "bg": "#F4F6F3",
+    "surface": "#ffffff",
+    "ink": "#10261F",
+    "text": "#10261F",
+    "soft": "#4A5E56",
+    "line": "#C6D2C9"
+  }
+}
