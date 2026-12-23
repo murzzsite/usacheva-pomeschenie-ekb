@@ -1,6 +1,6 @@
 {
   "site": "https://murzzsite.github.io/usacheva-pomeschenie-ekb",
-  "updated": "2026-12-22",
+  "updated": "2026-12-23",
   "awaiting": [
     {
       "slug": "kak-podobrat-pomeshchenie-pod-biznes",
@@ -9,6 +9,14 @@
       "description": "Что подготовить перед поиском коммерческого помещения, как сравнить варианты аренды и проверить технические требования до переговоров.",
       "reading_time": "6 мин чтения",
       "preview_url": "https://murzzsite.github.io/usacheva-pomeschenie-ekb/blog/preview/1118224d1a5d/kak-podobrat-pomeshchenie-pod-biznes/"
+    },
+    {
+      "slug": "sostav-rashodov-na-kommercheskoe-pomeshchenie",
+      "path": "articles/sostav-rashodov-na-kommercheskoe-pomeshchenie.md",
+      "title": "Как сравнить расходы на два коммерческих помещения",
+      "description": "При сравнении помещений фиксируйте полный состав расходов. Ставка за квадратный метр помогает начать поиск, но не показывает, какой бюджет нужен на запуск и работу бизнеса.",
+      "reading_time": "2 мин чтения",
+      "preview_url": "https://murzzsite.github.io/usacheva-pomeschenie-ekb/blog/preview/03f10dda7a15/sostav-rashodov-na-kommercheskoe-pomeshchenie/"
     }
   ],
   "scheduled": [],
