@@ -19,7 +19,7 @@
   "ctaUrl": "https://murzzsite.github.io/usacheva-pomeschenie-ekb/#form",
   "disclaimer": "Материал справочный, не является индивидуальной инвестиционной или юридической рекомендацией.",
   "telegramNotify": false,
-  "cadenceDays": 7,
+  "cadenceDays": 3,
   "homeLatest": 3,
   "staticPages": [
     "/",
