@@ -39,8 +39,8 @@ h3{font-size:clamp(1.15rem,1rem + .6vw,1.5rem);font-weight:500}
 .hero__lead{font-size:clamp(1.0625rem,1rem + .4vw,1.3rem);max-width:34em;margin-bottom:32px;color:var(--muted)}
 .shop{width:100%;max-width:440px;justify-self:end}
 .shop__sign{background:var(--green);color:#fff;font:500 clamp(.85rem,.7rem + .5vw,1.05rem) var(--fd);padding:16px;text-align:center;border-bottom:5px solid var(--gold);border-radius:8px 8px 0 0}
-.shop__window{position:relative;overflow:hidden;border:10px solid var(--ink);border-top-width:0;background:var(--soft);aspect-ratio:495/567}
-.shop__window img{width:100%;height:100%;object-fit:cover;animation:zoom 2.2s cubic-bezier(.2,.8,.2,1) both}
+.shop__window{position:relative;overflow:hidden;border:10px solid var(--ink);border-top-width:0;background:var(--soft);aspect-ratio:1}
+.shop__window img{width:100%;height:100%;object-fit:contain;display:block}
 .shop__shutter{position:absolute;inset:0;background:repeating-linear-gradient(180deg,#dfe5e1 0 18px,#b7c3bc 18px 21px);border-bottom:10px solid var(--ink);transform:translateY(-102%);animation:up 1.5s .25s cubic-bezier(.7,0,.2,1) both}
 .shop__glare{position:absolute;inset:-20% -60%;background:linear-gradient(105deg,transparent 45%,rgba(255,255,255,.35) 50%,transparent 55%);transform:translateX(-60%);animation:glare 1.6s 1.6s ease-out both;pointer-events:none}
 @keyframes up{from{transform:none}to{transform:translateY(-102%)}}
