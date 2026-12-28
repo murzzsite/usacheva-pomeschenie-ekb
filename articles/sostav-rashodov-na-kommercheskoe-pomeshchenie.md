@@ -5,7 +5,8 @@ slug: sostav-rashodov-na-kommercheskoe-pomeshchenie
 h1: "Как сравнить расходы на два коммерческих помещения"
 category: "Коммерческая недвижимость"
 author: "Екатерина Усачева"
-status: draft
+status: published
+date: 2026-12-28
 notified: false
 ---
 

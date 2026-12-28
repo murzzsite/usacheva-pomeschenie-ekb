@@ -73,14 +73,6 @@
       "description": "Сформулируйте цель, выберите приоритетные районы и проверьте документы и условия по конкретным объектам.",
       "reading_time": "2 мин чтения",
       "preview_url": "https://usacheva-realty.ru/blog/preview/69c70591587f/ny2027-08/"
-    },
-    {
-      "slug": "sostav-rashodov-na-kommercheskoe-pomeshchenie",
-      "path": "articles/sostav-rashodov-na-kommercheskoe-pomeshchenie.md",
-      "title": "Как сравнить расходы на два коммерческих помещения",
-      "description": "При сравнении помещений фиксируйте полный состав расходов. Ставка за квадратный метр помогает начать поиск, но не показывает, какой бюджет нужен на запуск и работу бизнеса.",
-      "reading_time": "2 мин чтения",
-      "preview_url": "https://usacheva-realty.ru/blog/preview/03f10dda7a15/sostav-rashodov-na-kommercheskoe-pomeshchenie/"
     }
   ],
   "scheduled": [],
@@ -89,6 +81,12 @@
       "slug": "prosmotr-kommercheskogo-pomescheniya",
       "title": "Что проверить на просмотре коммерческого помещения",
       "url": "https://usacheva-realty.ru/blog/prosmotr-kommercheskogo-pomescheniya/",
+      "date": "2026-12-28"
+    },
+    {
+      "slug": "sostav-rashodov-na-kommercheskoe-pomeshchenie",
+      "title": "Как сравнить расходы на два коммерческих помещения",
+      "url": "https://usacheva-realty.ru/blog/sostav-rashodov-na-kommercheskoe-pomeshchenie/",
       "date": "2026-12-28"
     }
   ]
