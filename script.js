@@ -68,8 +68,25 @@ function withChecklistSource(lead) {
   /* форма */
   const status = $('#status');
   const say = (t, err) => { status.textContent = t; status.classList.toggle('err', !!err); };
+  let sendingLead = false;
+  async function submitLead(options) {
+    const request = new AbortController();
+    const deadline = setTimeout(() => request.abort(), 15000);
+    sendingLead = true;
+    try {
+      const response = await fetch(LEAD_ENDPOINT, { ...options, signal: request.signal });
+      if (!response.ok) throw new Error('HTTP ' + response.status);
+      const receipt = await response.json();
+      if (!receipt || receipt.ok !== true) throw new Error('No delivery confirmation');
+    } finally {
+      clearTimeout(deadline);
+      sendingLead = false;
+    }
+  }
+
   form.addEventListener('submit', async e => {
     e.preventDefault();
+    if (sendingLead) return;
     {
       const fields = e.currentTarget.elements;
       if (fields._gotcha.value || e.currentTarget.querySelector('button[type="submit"]').disabled) return;
@@ -101,17 +118,16 @@ function withChecklistSource(lead) {
     const btn = $('button[type=submit]', form);
     btn.disabled = true; say('Отправляю…');
     try {
-      const r = await fetch(LEAD_ENDPOINT, {
+      await submitLead({
         method: 'POST', headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify(withChecklistSource({
           name: f.name.value.trim(), phone: f.phone.value.trim(), topic: f.topic.value, comment: f.comment.value.trim(),
           'Согласие на обработку ПДн': 'да', _gotcha: f._gotcha.value
         }))
       });
-      if (!r.ok) throw new Error(r.status);
       form.reset(); say('Заявка отправлена. Я свяжусь с вами.');
     } catch (err) {
-      say('Заявка не отправилась. Позвоните по номеру +7 922 292-23-95 или напишите в Telegram @Katusha_znaet.', true);
+      say('Не удалось подтвердить отправку. Данные остались в форме. Позвоните по номеру +7 922 292-23-95 или напишите в Telegram @Katusha_znaet.', true);
     } finally { btn.disabled = false; }
   });
 
